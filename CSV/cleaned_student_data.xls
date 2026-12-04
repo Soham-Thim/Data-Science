@@ -1,0 +1,193 @@
+Student_ID,Student_Name,Age,Gender,City,Course,Department,Semester,Attendance_Percentage,Daily_Study_Hours,Assignment_Score,Internal_Marks,Practical_Marks,Final_Exam_Marks,Total_Score,Grade,Result
+STU159,Dev Sharma,24.0,Other,Godhra,BCom,Commerce,4,66.3,2.7,86.0,39.0,75.0,71.0,67.8,B,Pass
+STU006,Ishita Shah,21.0,Other,Ahmedabad,BTech IT,Information Technology,4,83.6,2.5,82.0,31.0,26.0,59.0,48.8,C,Pass
+STU118,Anika Verma,20.0,Female,Gandhinagar,BBA,Management,1,73.5,5.3,89.0,47.0,49.0,31.0,47.3,C,Pass
+STU111,Aarav Mehta,20.0,Other,Gandhinagar,BCA,Computer Applications,2,88.4,3.4,43.0,35.0,34.0,71.0,50.4,C,Pass
+STU077,Priya Panchal,20.0,Other,Bharuch,BA Economics,Economics,5,77.2,0.9,40.0,48.0,33.0,66.0,51.0,C,Pass
+STU013,Pari Modi,18.0,Other,Dahod,BBA,Management,3,92.9,3.3,60.0,24.0,31.0,45.0,39.2,D,Fail
+STU072,Ayaan Shah,22.0,Female,Gandhinagar,BCom,Commerce,5,81.8,3.9,83.0,34.0,49.0,81.0,63.1,B,Pass
+STU167,Rahul Mishra,19.0,Male,Dahod,BCA,Computer Applications,8,53.4,5.7,63.0,60.0,56.0,33.0,53.0,C,Pass
+STU022,Rahul Verma,24.0,Male,Nadiad,BCA,Computer Applications,1,96.7,5.2,56.0,33.0,35.0,86.0,58.0,C,Pass
+STU016,Ishita Rao,21.0,Female,Dahod,BSc Computer Science,Computer Science,5,,4.3,74.0,32.0,41.0,72.0,56.1,C,Pass
+STU066,Ayaan Panchal,23.0,Female,Rajkot,BSc Computer Science,Computer Science,3,84.9,2.5,79.0,33.0,43.0,95.0,66.7,B,Pass
+STU100,Pari Verma,20.0,Male,Godhra,BSc Computer Science,Computer Science,3,96.1,5.7,72.0,43.0,47.0,68.0,58.1,C,Pass
+STU115,Kavya Panchal,18.0,Female,Rajkot,BBA,Management,1,93.4,4.1,62.0,33.0,34.0,54.0,46.0,C,Pass
+STU038,Rahul Verma,21.0,Male,Ahmedabad,BBA,Management,5,69.9,0.7,68.0,25.0,38.0,58.0,47.2,C,Pass
+STU101,Aditya Mehta,24.0,Male,Bharuch,BSc Computer Science,Computer Science,6,87.6,5.9,81.0,22.0,45.0,75.0,56.6,C,Pass
+STU144,Myra Rao,20.0,Female,Gandhinagar,BBA,Management,4,65.5,1.8,95.0,48.0,46.0,49.0,55.1,C,Pass
+STU132,Sai Rao,19.0,Other,Godhra,BBA,Management,1,63.0,4.8,98.0,34.0,44.0,97.0,70.8,B,Pass
+STU122,Neha Mishra,18.0,Female,Rajkot,BCA,Computer Applications,6,78.9,2.6,93.0,30.0,25.0,72.0,55.2,C,Pass
+STU035,Neha Mehta,19.0,Other,Anand,BSc Computer Science,Computer Science,2,94.7,0.6,77.0,45.0,49.0,77.0,63.4,B,Pass
+STU027,Tanvi Joshi,19.0,Female,Rajkot,BBA,Management,6,69.1,2.0,51.0,41.0,40.0,63.0,51.1,C,Pass
+STU197,Student 197,19.0,Male,Godhra,BSc Computer Science,Computer Science,3,86.0,6.6,42.0,97.0,33.0,92.0,66.0,B,Pass
+STU025,Tanvi Dave,22.0,Other,Anand,BSc Computer Science,Computer Science,1,98.2,0.9,58.0,22.0,39.0,33.0,35.2,D,Fail
+STU107,Anika Modi,23.0,Male,Anand,BTech IT,Information Technology,1,72.9,1.5,50.0,50.0,47.0,83.0,62.6,B,Pass
+STU163,,22.0,Other,Ahmedabad,BTech IT,Information Technology,7,46.7,3.8,48.0,99.0,37.0,42.0,56.5,C,Pass
+STU043,Reyansh Panchal,24.0,Female,Surat,BA Economics,Economics,5,84.5,3.1,,41.0,26.0,90.0,65.1,B,Pass
+STU189,Student 189,22.0,Male,Nadiad,BCom,Commerce,8,77.0,2.0,77.0,90.0,86.0,26.0,69.8,B,Pass
+STU081,Aditya Trivedi,20.0,Female,Nadiad,BTech IT,Information Technology,1,98.7,2.7,100.0,46.0,20.0,94.0,68.1,B,Pass
+STU139,Ishaan Joshi,23.0,Other,Nadiad,BBA,Management,5,94.3,2.3,53.0,49.0,31.0,64.0,52.0,C,Pass
+STU194,Student 194,23.0,Female,Ahmedabad,BCom,Commerce,7,46.0,1.3,46.0,88.0,44.0,85.0,65.8,B,Pass
+STU095,Karan Verma,19.0,Other,Bharuch,BCA,Computer Applications,4,97.5,5.9,73.0,40.0,50.0,79.0,62.5,B,Pass
+STU124,Sara Rao,21.0,Other,Gandhinagar,BCom,Commerce,3,64.7,3.3,79.0,33.0,23.0,61.0,49.1,C,Pass
+STU019,Riya Sharma,19.0,Female,Vadodara,BCom,Commerce,4,63.6,1.0,90.0,31.0,33.0,77.0,58.7,C,Pass
+STU161,Reyansh Panchal,24.0,Female,Bharuch,BCom,Commerce,5,76.3,1.5,59.0,39.0,29.0,55.0,45.5,D,Pass
+STU045,Aarav Patel,19.0,Male,Nadiad,BCom,Commerce,5,93.2,0.9,88.0,48.0,40.0,98.0,72.4,B,Pass
+STU174,Arjun Desai,23.0,Female,Vadodara,BBA,Management,2,50.7,4.9,85.0,33.0,44.0,94.0,64.0,C,Pass
+STU126,Rohan Joshi,20.0,Other,Anand,BTech IT,Information Technology,1,55.3,4.6,57.0,24.0,32.0,93.0,58.2,C,Pass
+STU116,Dev Sharma,21.0,Other,Godhra,BCom,Commerce,6,59.3,2.8,67.0,31.0,50.0,44.0,45.4,C,Pass
+STU057,Kavya Mehta,19.0,Female,Surat,BSc Computer Science,Computer Science,4,85.1,3.6,62.0,34.0,42.0,57.0,49.0,C,Pass
+STU184,Dev Joshi,18.0,Female,Gandhinagar,BBA,Management,5,62.4,6.3,50.0,73.0,53.0,50.0,56.5,C,Pass
+STU053,Aarav Panchal,20.0,Male,Nadiad,BBA,Management,6,90.9,4.5,94.0,49.0,24.0,93.0,68.4,B,Pass
+STU198,Student 198,21.0,Male,Surat,BCom,Commerce,5,53.0,6.7,49.0,48.0,95.0,35.0,56.8,C,Pass
+STU091,Rahul Singh,24.0,Female,Ahmedabad,BCom,Commerce,5,56.6,0.9,71.0,27.0,43.0,36.0,40.4,D,Fail
+STU182,Karan Shah,22.0,Male,Surat,BA Economics,Economics,5,59.1,7.5,38.0,33.0,63.0,23.0,39.2,D,Fail
+STU083,Myra Modi,23.0,Other,Vadodara,BCom,Commerce,1,56.3,4.0,65.0,42.0,25.0,64.0,50.9,C,Pass
+STU192,Student 192,21.0,Other,Nadiad,BBA,Management,1,75.5,5.3,88.0,33.0,79.0,35.0,58.8,C,Pass
+STU007,Kavya Mishra,19.0,Male,Rajkot,BA Economics,Economics,6,66.0,3.0,69.0,49.0,40.0,96.0,69.0,B,Pass
+STU150,Aarav Modi,18.0,Male,Bharuch,BCA,Computer Applications,3,64.7,1.3,89.0,23.0,44.0,61.0,52.3,C,Pass
+STU190,Student 190,18.0,Male,Dahod,BCA,Computer Applications,6,52.2,1.4,68.0,95.0,31.0,55.0,62.2,C,Pass
+STU171,Karan Mishra,21.0,Other,Godhra,BCA,Computer Applications,6,61.8,4.8,40.0,64.0,34.0,57.0,48.8,D,Pass
+STU032,Aarav Trivedi,24.0,Other,Vadodara,BSc Computer Science,Computer Science,6,99.1,1.4,91.0,37.0,42.0,79.0,62.9,B,Pass
+STU089,Arjun Verma,22.0,Female,Surat,BTech IT,Information Technology,1,94.3,2.9,93.0,20.0,43.0,43.0,44.8,D,Fail
+STU031,Reyansh Mishra,23.0,Female,Vadodara,BTech IT,Information Technology,5,77.0,5.5,41.0,22.0,40.0,79.0,51.2,C,Pass
+STU047,Myra Patel,22.0,Other,Dahod,BSc Computer Science,Computer Science,1,75.5,4.9,75.0,50.0,44.0,81.0,64.9,B,Pass
+STU148,Aadhya Verma,20.0,Other,Rajkot,BSc Computer Science,Computer Science,4,99.8,2.6,38.0,30.0,49.0,37.0,37.8,D,Fail
+STU152,Manav Verma,23.0,Female,Vadodara,BCom,Commerce,7,88.2,1.5,88.0,56.0,60.0,50.0,63.5,C,Pass
+STU175,Meera Mehta,22.0,Female,Gandhinagar,BCA,Computer Applications,4,77.5,0.7,51.0,32.0,97.0,53.0,58.2,C,Pass
+STU120,Vihaan Gupta,20.0,Male,Surat,BA Economics,Economics,2,91.3,5.1,38.0,39.0,49.0,59.0,48.9,C,
+STU177,Tanvi Dave,22.0,Other,Anand,BSc Computer Science,Computer Science,5,59.7,3.0,60.0,64.0,62.0,88.0,68.5,B,Pass
+STU012,Karan Modi,22.0,Other,Surat,BTech IT,Information Technology,6,70.3,2.1,55.0,34.0,20.0,58.0,44.0,D,Fail
+STU134,Rahul Joshi,24.0,Male,Rajkot,BTech IT,Information Technology,5,57.5,3.3,74.0,34.0,34.0,29.0,38.0,D,Fail
+STU121,Krishna Singh,24.0,Male,Surat,BTech IT,Information Technology,3,70.8,1.5,53.0,38.0,41.0,76.0,56.0,C,Pass
+STU195,Student 195,19.0,Female,Ahmedabad,BA Economics,Economics,3,78.3,7.0,65.0,82.0,70.0,47.0,66.0,B,Pass
+STU129,Myra Dave,23.0,Male,Nadiad,BTech IT,Information Technology,1,74.7,1.1,90.0,38.0,32.0,92.0,66.2,B,Pass
+STU200,Student 200,23.0,Male,Dahod,BTech IT,Information Technology,1,54.6,0.9,57.0,69.0,64.0,76.0,66.5,B,Pass
+STU058,Kavya Rao,23.0,Female,Gandhinagar,BBA,Management,1,90.0,1.4,74.0,23.0,38.0,28.0,35.7,D,Fail
+STU094,Kavya Mishra,19.0,Female,Bharuch,BCom,Commerce,5,61.4,3.0,67.0,34.0,28.0,26.0,34.5,D,Fail
+STU054,Riya Rao,23.0,Female,Rajkot,BCA,Computer Applications,1,83.9,1.2,94.0,25.0,21.0,58.0,47.8,C,Pass
+STU130,Ishita Joshi,23.0,Other,Anand,BTech IT,Information Technology,2,70.0,1.4,100.0,40.0,23.0,92.0,66.4,B,Pass
+STU156,Kavya Mishra,22.0,Male,Rajkot,BA Economics,Economics,2,82.6,6.1,52.0,98.0,53.0,46.0,62.2,C,Pass
+STU105,Aadhya Sharma,20.0,Female,Gandhinagar,BBA,Management,6,86.3,3.5,54.0,48.0,33.0,37.0,41.5,,Fail
+STU046,Sara Panchal,19.0,Male,Dahod,BSc Computer Science,Computer Science,6,85.9,5.4,48.0,44.0,33.0,53.0,46.0,C,Pass
+STU042,Reyansh Panchal,23.0,Female,Bharuch,BCom,Commerce,6,88.7,1.5,73.0,32.0,37.0,25.0,36.4,D,Fail
+STU024,Arjun Desai,20.0,Female,Dahod,BSc Computer Science,Computer Science,1,81.1,3.5,75.0,21.0,21.0,99.0,60.3,B,Pass
+STU082,Vivaan Desai,22.0,Male,Bharuch,BTech IT,Information Technology,5,89.0,3.9,41.0,26.0,28.0,95.0,56.2,C,Pass
+STU119,Ishaan Trivedi,18.0,Other,Rajkot,BA Economics,Economics,5,64.6,4.1,63.0,47.0,23.0,69.0,53.4,C,Pass
+STU191,Student 191,20.0,Female,Godhra,BTech IT,Information Technology,2,81.5,7.7,62.0,64.0,46.0,97.0,67.2,B,Pass
+STU093,Diya Panchal,19.0,Other,Nadiad,BSc Computer Science,Computer Science,5,73.5,4.2,58.0,25.0,25.0,35.0,34.0,D,Fail
+STU108,Rahul Mishra,22.0,Male,Dahod,BCA,Computer Applications,1,90.4,1.8,51.0,45.0,38.0,51.0,46.9,C,Pass
+STU085,Ira Dave,21.0,Other,Surat,BCom,Commerce,2,75.6,1.3,59.0,49.0,39.0,90.0,64.9,B,Pass
+STU051,Reyansh Dave,21.0,Female,Nadiad,BCom,Commerce,5,97.6,0.6,83.0,35.0,20.0,70.0,53.2,C,Pass
+STU137,Pari Mishra,19.0,Female,Nadiad,BCA,Computer Applications,2,86.8,6.0,55.0,31.0,31.0,61.0,46.6,C,Pass
+STU040,Vivaan Singh,21.0,Other,Rajkot,BCA,Computer Applications,5,96.7,3.5,60.0,31.0,33.0,33.0,36.6,D,Fail
+STU060,Meera Shah,24.0,Male,Nadiad,BA Economics,Economics,1,70.6,2.9,82.0,22.0,36.0,68.0,52.2,C,Pass
+STU008,Dev Gupta,24.0,Other,Rajkot,BCA,Computer Applications,2,92.0,4.9,86.0,28.0,22.0,52.0,45.1,C,Pass
+STU125,Sara Verma,23.0,Male,Surat,BTech IT,Information Technology,1,64.9,5.9,42.0,20.0,26.0,63.0,41.7,D,Fail
+STU147,Manav Verma,19.0,Female,Vadodara,BCom,Commerce,1,97.6,1.7,92.0,48.0,31.0,28.0,43.2,D,Fail
+STU142,Ishaan Dave,24.0,Other,Nadiad,BCA,Computer Applications,5,89.7,5.1,39.0,41.0,30.0,41.0,38.5,D,Fail
+STU088,Riya Panchal,19.0,Female,Vadodara,BCom,Commerce,1,69.3,3.1,83.0,32.0,41.0,44.0,46.2,C,Pass
+STU010,Ira Modi,22.0,Male,Surat,BCom,Commerce,3,64.9,6.0,100.0,35.0,22.0,31.0,40.5,D,Fail
+STU075,Priya Dave,21.0,Male,Surat,BCA,Computer Applications,6,65.5,2.0,60.0,33.0,23.0,94.0,59.5,C,Pass
+STU092,Rohan Mishra,23.0,Female,Rajkot,BCA,Computer Applications,4,62.5,2.1,38.0,21.0,30.0,32.0,29.8,D,Fail
+STU146,Rahul Sharma,24.0,Female,Godhra,BTech IT,Information Technology,5,97.0,4.4,50.0,29.0,22.0,45.0,37.1,D,Fail
+STU063,Manav Sharma,19.0,Male,Godhra,BCom,Commerce,5,82.5,2.6,38.0,35.0,47.0,66.0,50.2,C,Pass
+STU186,Riya Sharma,18.0,Female,Vadodara,BCom,Commerce,7,53.4,1.8,52.0,68.0,78.0,90.0,53.96010101010101,B,Pass
+STU178,Ayaan Panchal,20.0,Female,Rajkot,BSc Computer Science,,1,90.4,7.2,66.0,31.0,44.0,64.0,51.2,C,Pass
+STU103,Sara Patel,22.0,Other,Bharuch,BA Economics,Economics,3,96.2,1.7,43.0,40.0,46.0,84.0,59.2,C,Pass
+STU151,Tanvi Patel,24.0,Other,Ahmedabad,BTech IT,Information Technology,6,92.2,5.7,58.0,36.0,27.0,62.0,45.8,D,Pass
+STU128,Riya Panchal,22.0,Male,Gandhinagar,BCom,Commerce,6,83.8,2.1,86.0,20.0,50.0,66.0,54.3,C,Pass
+STU011,Rahul Mehta,24.0,Male,Ahmedabad,BBA,Management,4,81.8,2.6,94.0,36.0,28.0,95.0,66.7,B,Pass
+STU064,Reyansh Trivedi,24.0,Male,Ahmedabad,BTech IT,Information Technology,3,67.6,3.8,70.0,37.0,20.0,91.0,60.1,B,Pass
+STU188,Rahul Verma,25.0,Male,Nadiad,BCA,Computer Applications,1,57.6,1.5,26.0,74.0,98.0,29.0,56.8,C,Pass
+STU123,Rohan Rao,22.0,Female,Nadiad,BCA,Computer Applications,1,62.0,4.6,41.0,41.0,22.0,59.0,44.4,D,Fail
+STU076,Tanvi Joshi,24.0,Other,Bharuch,BSc Computer Science,Computer Science,1,57.7,4.9,71.0,34.0,23.0,84.0,57.4,C,Pass
+STU145,Myra Sharma,24.0,Female,Vadodara,BTech IT,Information Technology,4,77.6,2.8,55.0,46.0,26.0,42.0,41.8,D,Fail
+STU087,Karan Sharma,24.0,Male,Anand,BSc Computer Science,Computer Science,4,79.2,2.4,83.0,34.0,49.0,66.0,57.2,C,Pass
+STU173,Aditya Singh,23.0,Female,Dahod,BCA,Computer Applications,6,67.9,0.8,31.0,34.0,60.0,35.0,40.0,D,Pass
+STU017,Myra Shah,19.0,Male,Vadodara,BSc Computer Science,Computer Science,1,70.2,3.7,64.0,38.0,27.0,25.0,34.5,D,Fail
+STU073,Ira Joshi,22.0,Other,Ahmedabad,BA Economics,Economics,1,82.4,4.6,61.0,40.0,26.0,58.0,47.5,C,Pass
+STU133,Karan Modi,22.0,Female,Godhra,BBA,Management,6,99.4,2.3,75.0,24.0,,33.0,37.2,D,Fail
+STU181,Myra Modi,20.0,Other,Vadodara,BCom,Commerce,3,89.5,2.9,88.0,36.0,97.0,71.0,73.0,B,Pass
+STU055,Reyansh Sharma,20.0,Female,Vadodara,BTech IT,Information Technology,4,67.5,5.7,88.0,28.0,46.0,35.0,43.4,D,Fail
+STU001,Rahul Shah,18.0,Male,Gandhinagar,BBA,Management,3,66.0,1.3,48.0,41.0,43.0,94.0,63.6,B,Pass
+STU099,Vivaan Rao,20.0,Other,Rajkot,BBA,Management,2,59.1,2.1,88.0,25.0,26.0,41.0,41.0,D,Fail
+STU169,Reyansh Dave,25.0,Female,Nadiad,BCom,Commerce,3,83.5,2.5,94.0,81.0,98.0,41.0,78.5,B,Pass
+STU165,Ayaan Panchal,23.0,Female,Rajkot,BSc Computer Science,Computer Science,2,88.1,5.5,67.0,53.0,52.0,53.0,56.2,C,Pass
+STU005,Ishaan Dave,23.0,Male,Anand,BA Economics,Economics,3,81.0,4.4,40.0,41.0,27.0,62.0,46.5,C,Pass
+STU179,Ira Dave,18.0,Other,Godhra,BCom,Commerce,6,60.5,5.4,76.0,79.0,78.0,96.0,82.2,A,Pass
+STU199,Student 199,25.0,Other,Nadiad,BA Economics,Economics,5,60.7,1.7,37.0,59.0,33.0,66.0,48.8,D,Pass
+STU098,Kavya Gupta,20.0,Female,Godhra,BSc Computer Science,Computer Science,6,63.6,1.9,52.0,,23.0,30.0,34.4,D,Fail
+STU127,Pari Verma,24.0,Male,Rajkot,BBA,Management,3,58.2,5.2,40.0,33.0,20.0,83.0,51.5,C,Pass
+STU009,Reyansh Mishra,21.0,Female,,BCom,Commerce,6,75.6,2.0,66.0,43.0,37.0,93.0,65.2,B,Pass
+STU084,Anika Panchal,18.0,Other,Bharuch,BSc Computer Science,Computer Science,1,75.8,1.1,54.0,35.0,49.0,62.0,51.5,C,Pass
+STU170,Aditya Shah,20.0,Male,Gandhinagar,BCA,Computer Applications,6,69.7,2.5,31.0,27.0,56.0,93.0,51.8,C,Pass
+STU086,Ishita Shah,20.0,Other,Gandhinagar,BCom,Commerce,3,97.0,3.3,35.0,29.0,43.0,63.0,46.3,C,Pass
+STU114,Aditya Mehta,20.0,Female,Dahod,BA Economics,Economics,6,81.3,4.4,83.0,39.0,36.0,62.0,54.2,C,Pass
+STU014,Tanvi Patel,22.0,Other,Ahmedabad,BTech IT,Information Technology,4,55.9,5.6,74.0,27.0,21.0,55.0,44.0,D,Fail
+STU034,Manav Modi,24.0,Female,Gandhinagar,BCA,Computer Applications,3,64.5,1.9,48.0,31.0,44.0,96.0,62.2,B,Pass
+STU022,Rahul Verma,24.0,Male,Nadiad,BCA,Computer Applications,1,,5.2,56.0,33.0,35.0,86.0,58.0,C,Pass
+STU109,Reyansh Rao,19.0,Male,Dahod,BSc Computer Science,Computer Science,3,89.8,4.8,35.0,28.0,47.0,43.0,38.8,D,Fail
+STU104,Rahul Panchal,18.0,Other,Surat,BSc Computer Science,Computer Science,1,97.6,2.2,98.0,23.0,23.0,55.0,47.0,C,Pass
+STU155,Rahul Mehta,25.0,Male,Ahmedabad,BBA,Management,4,87.8,2.0,92.0,49.0,57.0,60.0,64.5,C,Pass
+STU168,Kavya Rao,19.0,Female,Gandhinagar,BBA,Management,3,79.7,3.2,97.0,27.0,47.0,29.0,50.0,C,Pass
+STU070,Vihaan Dave,18.0,Female,Ahmedabad,BA Economics,Economics,3,76.1,2.9,58.0,50.0,21.0,57.0,48.2,C,Pass
+STU090,Aditya Sharma,24.0,Female,Rajkot,BTech IT,Information Technology,3,83.0,2.7,45.0,47.0,30.0,,61.7,B,Pass
+STU003,Myra Rao,20.0,Male,Ahmedabad,BCA,Computer Applications,2,86.4,2.4,54.0,26.0,50.0,68.0,51.8,C,Pass
+STU020,Karan Mishra,23.0,Other,Godhra,BCA,Computer Applications,1,73.1,2.4,48.0,27.0,26.0,49.0,38.8,D,Fail
+STU068,Reyansh Desai,23.0,Female,Anand,BCom,Commerce,3,87.6,5.9,71.0,23.0,46.0,49.0,45.2,C,Pass
+STU187,Kavya Mishra,19.0,Male,Rajkot,BA Economics,Economics,3,87.8,7.8,48.0,60.0,60.0,55.0,55.8,C,Pass
+STU052,Ishita Modi,24.0,Female,Godhra,BCom,Commerce,5,88.6,3.5,63.0,35.0,27.0,59.0,47.2,C,Pass
+STU079,Rahul Sharma,20.0,Female,Rajkot,BSc Computer Science,Computer Science,5,74.6,5.0,46.0,35.0,31.0,77.0,52.6,C,Pass
+STU044,Karan Shah,20.0,Male,Surat,BA Economics,Economics,6,83.5,2.3,65.0,41.0,29.0,53.0,47.0,C,Pass
+STU143,Arjun Mehta,19.0,Other,Anand,BBA,Management,5,91.4,1.4,91.0,21.0,33.0,71.0,53.9,C,Pass
+STU065,Ayaan Singh,21.0,Male,Bharuch,BCom,Commerce,5,89.1,4.3,97.0,34.0,45.0,27.0,42.8,D,Fail
+STU067,Priya Sharma,20.0,Other,Surat,BTech IT,Information Technology,3,65.4,4.5,,23.0,43.0,93.0,62.8,B,Pass
+STU172,Myra Dave,18.0,Male,Nadiad,BTech IT,Information Technology,7,84.6,3.7,48.0,70.0,31.0,,54.0,C,Pass
+STU062,Kavya Gupta,22.0,Male,Bharuch,BCom,Commerce,4,74.6,4.5,69.0,30.0,47.0,56.0,49.7,C,Pass
+STU021,Arjun Panchal,19.0,Male,Vadodara,BTech IT,Information Technology,4,66.2,5.6,91.0,45.0,47.0,95.0,72.3,B,Pass
+STU154,Anika Panchal,25.0,Other,Bharuch,BSc Computer Science,Computer Science,1,90.5,5.2,37.0,81.0,76.0,48.0,60.5,C,Pass
+STU164,Kavya Gupta,25.0,Male,Bharuch,BCom,Commerce,7,57.9,0.9,90.0,42.0,94.0,43.0,67.2,B,Pass
+STU021,Arjun Panchal,19.0,Male,Vadodara,BTech IT,Information Technology,4,66.2,5.6,91.0,45.0,47.0,95.0,53.96010101010101,B,Pass
+STU015,Aditya Singh,21.0,Female,Dahod,BCA,Computer Applications,5,89.5,1.2,95.0,50.0,37.0,46.0,52.5,C,Pass
+STU141,Pari Trivedi,18.0,Male,Ahmedabad,BTech IT,Information Technology,3,63.1,1.7,97.0,26.0,27.0,42.0,43.2,D,Fail
+STU140,Arjun Rao,23.0,Male,Nadiad,BCA,Computer Applications,3,80.2,4.0,77.0,46.0,24.0,92.0,64.7,B,Pass
+STU080,Karan Shah,24.0,Male,Godhra,BSc Computer Science,Computer Science,3,73.5,3.2,86.0,46.0,44.0,95.0,71.2,B,Pass
+STU023,Manav Patel,19.0,Other,Godhra,BCom,Commerce,1,99.3,2.0,93.0,29.0,33.0,96.0,66.2,B,Pass
+STU059,Karan Modi,21.0,Other,Gandhinagar,BCom,Commerce,6,63.9,3.8,66.0,,42.0,63.0,49.2,C,Pass
+STU102,Anika Shah,21.0,Male,Anand,BTech IT,Information Technology,6,88.7,1.9,83.0,46.0,40.0,72.0,60.8,B,Pass
+STU110,Krishna Gupta,19.0,Other,Rajkot,BCA,Computer Applications,6,94.0,1.2,80.0,45.0,45.0,55.0,54.2,C,Pass
+STU033,Vihaan Shah,23.0,Female,Rajkot,BSc Computer Science,Computer Science,5,56.6,2.5,53.0,33.0,24.0,30.0,33.0,D,Fail
+STU074,Sai Desai,19.0,Female,Bharuch,BA Economics,Economics,1,62.0,2.7,95.0,29.0,,54.0,47.3,C,Pass
+STU176,Ira Joshi,21.0,Other,Ahmedabad,BA Economics,Economics,7,49.6,4.1,76.0,59.0,55.0,95.0,71.2,B,Pass
+STU056,Neha Verma,18.0,Male,Vadodara,BTech IT,Information Technology,2,84.3,4.8,40.0,44.0,20.0,56.0,43.4,D,Fail
+STU160,Arjun Panchal,24.0,Male,Vadodara,BTech IT,Information Technology,2,45.4,6.4,84.0,73.0,58.0,77.0,73.0,B,Pass
+STU036,Krishna Mehta,24.0,Female,Bharuch,BBA,Management,1,72.2,0.7,95.0,27.0,26.0,83.0,59.4,C,Pass
+STU050,Arjun Desai,21.0,Female,Vadodara,BBA,Management,2,86.8,0.9,87.0,30.0,37.0,84.0,61.5,B,Pass
+STU153,Tanvi Gupta,25.0,Other,Bharuch,BCA,Computer Applications,7,90.3,3.8,73.0,56.0,38.0,27.0,48.5,D,Pass
+STU138,Rohan Trivedi,23.0,Other,Nadiad,BA Economics,Economics,1,90.5,4.1,43.0,30.0,23.0,96.0,57.0,C,Pass
+STU166,Rohan Rao,20.0,Female,Nadiad,BCA,Computer Applications,2,46.2,1.2,83.0,78.0,76.0,57.0,73.5,B,Pass
+STU037,Dev Gupta,24.0,Female,Rajkot,BSc Computer Science,Computer Science,2,56.1,,77.0,28.0,47.0,33.0,41.1,D,Fail
+STU004,Aadhya Shah,21.0,Male,Dahod,BTech IT,Information Technology,5,66.9,0.7,93.0,37.0,23.0,73.0,57.0,C,Pass
+STU041,Kavya Trivedi,23.0,Other,Surat,BCA,Computer Applications,6,95.5,3.3,87.0,30.0,32.0,62.0,51.8,C,Pass
+STU071,Dev Shah,21.0,Female,Ahmedabad,BCom,Commerce,1,81.0,4.3,54.0,24.0,45.0,97.0,61.9,B,Pass
+STU096,Myra Dave,20.0,Female,Bharuch,BSc Computer Science,Computer Science,4,93.4,1.1,83.0,38.0,31.0,98.0,67.3,B,Pass
+STU106,Ira Joshi,18.0,Other,Rajkot,BBA,Management,3,64.8,2.9,65.0,47.0,31.0,37.0,42.5,D,Fail
+STU158,Neha Mehta,22.0,Other,Anand,BSc Computer Science,Computer Science,6,69.0,6.7,72.0,76.0,27.0,45.0,55.0,C,Pass
+STU048,Ira Dave,22.0,Other,Godhra,BCom,Commerce,2,88.5,3.1,68.0,44.0,27.0,60.0,50.6,C,Pass
+STU193,Student 193,21.0,Other,Surat,BBA,Management,1,77.8,7.5,98.0,81.0,86.0,57.0,80.5,A,Pass
+STU018,Ayaan Shah,18.0,Other,Gandhinagar,BTech IT,Information Technology,1,78.1,2.0,97.0,26.0,37.0,41.0,44.8,D,Fail
+STU061,Dev Sharma,18.0,Other,Bharuch,BCom,Commerce,3,83.6,5.1,54.0,33.0,25.0,91.0,57.8,C,Pass
+STU113,Ishita Panchal,21.0,Other,Surat,BBA,Management,1,77.1,5.5,44.0,48.0,22.0,66.0,49.4,C,Pass
+STU069,Diya Mehta,20.0,Other,Godhra,BCA,Computer Applications,6,79.0,2.0,41.0,37.0,29.0,41.0,37.6,D,Fail
+STU026,Aadhya Shah,22.0,Other,Rajkot,BSc Computer Science,Computer Science,5,81.8,3.9,88.0,41.0,38.0,97.0,69.9,B,Pass
+STU039,Kavya Panchal,20.0,Male,Bharuch,BBA,Management,3,74.6,5.9,49.0,32.0,48.0,98.0,64.2,B,Pass
+STU049,Rahul Desai,20.0,Male,Surat,BCom,Commerce,1,87.1,1.8,77.0,30.0,48.0,94.0,66.2,B,Pass
+STU162,Aditya Mehta,23.0,Male,Bharuch,BSc Computer Science,Computer Science,4,76.1,6.2,68.0,71.0,65.0,64.0,67.0,B,Pass
+STU149,Meera Mehta,19.0,Female,Gandhinagar,BCA,Computer Applications,3,96.3,3.1,52.0,44.0,42.0,85.0,61.2,B,Pass
+STU112,Vihaan Sharma,22.0,Male,Godhra,BSc Computer Science,Computer Science,5,57.0,4.8,73.0,34.0,40.0,28.0,38.6,D,Fail
+STU136,Rahul Desai,20.0,Other,Ahmedabad,BA Economics,Economics,4,77.6,5.8,92.0,23.0,45.0,68.0,55.8,C,Pass
+STU097,Aarav Dave,23.0,Female,Anand,BCom,Commerce,3,55.4,5.3,41.0,49.0,39.0,88.0,61.4,B,Pass
+STU028,Tanvi Gupta,18.0,Other,Bharuch,BCA,Computer Applications,4,83.0,,47.0,22.0,37.0,52.0,40.8,D,Fail
+STU183,Aarav Patel,21.0,Male,Nadiad,BCom,Commerce,8,94.0,6.1,100.0,88.0,92.0,38.0,79.5,B,Pass
+STU131,Manav Gupta,20.0,Female,Anand,BTech IT,Information Technology,6,98.1,4.0,53.0,27.0,23.0,43.0,36.5,D,Fail
